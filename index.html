@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wszystkiego najlepszego, Zosiu! 🎉</title>
+  <meta name="description" content="Kartka urodzinowa na 18. urodziny Zosi">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <div class="stars" id="stars" aria-hidden="true"></div>
+  <div class="balloons" id="balloons" aria-hidden="true"></div>
+
+  <!-- ===== KOPERTA (intro) ===== -->
+  <section id="intro" class="intro">
+    <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Otwórz kopertę">
+      <div class="env-back"></div>
+      <div class="env-card"><span>Dla Zosi</span></div>
+      <div class="env-front"></div>
+      <div class="env-flap"></div>
+      <div class="seal">♥</div>
+    </div>
+    <p class="hint">Kliknij kopertę ✨</p>
+  </section>
+
+  <!-- ===== KARTKA ===== -->
+  <main id="card" class="card hidden">
+
+    <!-- Hero -->
+    <section class="hero">
+      <p class="eyebrow">Wszystkiego najlepszego</p>
+      <h1 class="name" id="heroName">Zosiu!</h1>
+      <div class="big18" aria-label="18 lat">
+        <span id="counter">0</span>
+      </div>
+      <p class="sub">dziś zaczyna się Twój nowy rozdział</p>
+      <a href="#message" class="scroll-down" aria-label="Przewiń w dół">⌄</a>
+    </section>
+
+    <!-- List -->
+    <section id="message" class="section">
+      <h2 class="reveal">List do Ciebie</h2>
+      <div class="letter reveal">
+        <p id="typed" aria-live="polite"></p>
+        <p class="signature" id="signature"></p>
+      </div>
+    </section>
+
+    <!-- Galeria -->
+    <section class="section">
+      <h2 class="reveal">Nasze wspomnienia</h2>
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+    <!-- 18 życzeń -->
+    <section class="section">
+      <h2 class="reveal">18 życzeń na 18 urodziny</h2>
+      <div class="wishes" id="wishes"></div>
+    </section>
+
+    <!-- Tort -->
+    <section class="section cake-section">
+      <h2 class="reveal">Czas na tort!</h2>
+      <div class="cake" id="cake">
+        <div class="candles">
+          <div class="candle"><i class="flame"></i></div>
+          <div class="candle"><i class="flame"></i></div>
+          <div class="candle"><i class="flame"></i></div>
+        </div>
+        <div class="tier t2"><b>18</b></div>
+        <div class="tier t1"></div>
+        <div class="plate"></div>
+      </div>
+      <button class="btn" id="blowBtn">Zdmuchnij świeczki 🎂</button>
+      <p class="wish-note" id="wishNote"></p>
+    </section>
+
+    <footer class="footer">
+      <p>Z całego serca ❤</p>
+      <button class="btn ghost" id="partyBtn">Jeszcze więcej konfetti 🎉</button>
+    </footer>
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-close" id="lbClose" aria-label="Zamknij">×</button>
+    <img id="lbImg" alt="">
+    <p id="lbCap"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
